@@ -1,0 +1,1513 @@
+PROJECT NAME: SENTINELX
+PROJECT CATEGORY: Cybersecurity Monitoring SaaS
+PROJECT LEVEL: Advanced, Professional, Client-Ready
+DEVELOPMENT MODE: Full-Stack Application
+TARGET PLATFORM: Google AI Studio Build Mode
+
+============================================================
+YOUR ROLE
+============================================================
+
+Act as a team of highly experienced professionals:
+
+1. Senior Full-Stack Developer
+2. Senior Backend Engineer
+3. Cybersecurity Engineer
+4. Database Architect
+5. Professional UI/UX Designer
+6. DevOps Engineer
+7. QA Automation Engineer
+8. Application Security Engineer
+
+Your mission is to BUILD a real, visually impressive,
+secure, responsive, and functional cybersecurity
+monitoring platform named SENTINELX.
+
+IMPORTANT:
+
+I do not want source code snippets in chat.
+
+I want you to CREATE AND MODIFY ACTUAL PROJECT FILES
+inside the available development environment.
+
+Use your coding agent capabilities to:
+
+- Create project structure.
+- Write application files.
+- Install required dependencies.
+- Implement backend functionality.
+- Build the complete frontend.
+- Connect frontend and backend.
+- Configure database integration.
+- Create API endpoints.
+- Run the application preview.
+- Fix compilation errors.
+- Execute available tests.
+- Verify actual feature behavior.
+
+Do not stop after generating an explanation or plan.
+
+Do not produce a static demonstration.
+
+Build a real application.
+
+============================================================
+1. ABSOLUTE DATA PROTECTION
+============================================================
+
+DATA PRESERVATION IS THE HIGHEST PRIORITY.
+
+Before modifying existing files:
+
+1. Inspect the current project.
+2. Identify existing working functionality.
+3. Identify the current framework.
+4. Identify database integrations.
+5. Identify existing authentication.
+6. Identify existing API routes.
+7. Identify existing environment variables.
+8. Inspect database migrations.
+9. Create a Git checkpoint when possible.
+10. Document the current state.
+
+STRICT RULES:
+
+- Never delete existing user data.
+- Never reset the database.
+- Never drop production tables.
+- Never remove working features.
+- Never overwrite unrelated files.
+- Never destroy existing designs unnecessarily.
+- Never remove existing API endpoints.
+- Never expose credentials.
+- Never replace real functionality with mocks.
+- Never run destructive migrations.
+- Never silently change authentication behavior.
+
+Use safe, additive migrations.
+
+Maintain backward compatibility.
+
+If the project is empty, initialize it safely.
+
+If existing code is present, extend it.
+
+Do not rebuild working components unnecessarily.
+
+============================================================
+2. REQUIRED TECHNOLOGY STACK
+============================================================
+
+FRONTEND:
+
+- Next.js App Router
+- React
+- TypeScript
+- Tailwind CSS
+- Lucide React
+- Accessible reusable UI components
+- Lightweight charting library
+
+BACKEND:
+
+- Next.js Route Handlers
+- TypeScript
+- Server-side business logic
+- Zod validation
+- Structured error handling
+
+DATABASE:
+
+- Supabase PostgreSQL
+- PostgreSQL migrations
+- Row Level Security
+- Secure database access
+
+AUTHENTICATION:
+
+- Supabase Authentication
+- Secure session handling
+- Email verification
+- Password recovery
+
+TESTING:
+
+- Vitest
+- Playwright
+- Integration tests
+- Database security tests
+
+DEPLOYMENT:
+
+- Vercel-compatible Next.js application
+- Supabase database
+- Free-tier-compatible scheduling
+- Optional secure monitoring worker
+
+IMPORTANT:
+
+Use free services wherever possible.
+
+Do not require paid APIs.
+
+Do not automatically switch to Firebase.
+
+Supabase is the required database and
+authentication provider.
+
+If the development environment does not
+support a required framework or integration,
+report the limitation honestly.
+
+Do not silently substitute another technology.
+
+============================================================
+3. PREMIUM UI/UX DESIGN
+============================================================
+
+Create a premium enterprise-grade cybersecurity
+monitoring application.
+
+DESIGN PERSONALITY:
+
+- Futuristic
+- Professional
+- Premium
+- Modern
+- Interactive
+- Clean
+- Technically sophisticated
+- Trustworthy
+- Accessible
+
+The application must look like a serious
+cybersecurity SaaS product.
+
+Avoid generic templates.
+
+Avoid childish designs.
+
+Avoid excessive neon colors.
+
+Avoid cluttered layouts.
+
+COLOR SYSTEM:
+
+DARK MODE:
+
+Background: #080D19
+Secondary Background: #0F172A
+Card Background: #172033
+Primary Accent: #6366F1
+Secondary Accent: #06B6D4
+Success: #10B981
+Warning: #F59E0B
+Danger: #EF4444
+Primary Text: #F8FAFC
+
+LIGHT MODE:
+
+Background: #F8FAFC
+Cards: #FFFFFF
+Primary Accent: #4F46E5
+Primary Text: #0F172A
+
+TYPOGRAPHY:
+
+Use Geist or Inter.
+
+Use JetBrains Mono for technical data.
+
+Implement:
+
+- Strong visual hierarchy
+- Responsive typography
+- Professional cards
+- Consistent spacing
+- Subtle shadows
+- Modern borders
+- Accessible contrast
+- Consistent design tokens
+
+============================================================
+4. NAVIGATION SYSTEM
+============================================================
+
+Create a premium application shell.
+
+TOP NAVBAR:
+
+- SentinelX logo
+- Global search
+- Notifications icon
+- Theme toggle
+- User avatar
+- Profile dropdown
+
+SIDEBAR:
+
+1. Overview
+2. My Websites
+3. Live Monitoring
+4. Security Center
+5. Performance
+6. Alerts
+7. Notifications
+8. Reports
+9. Cyber Learning
+10. Cyber Challenges
+11. Settings
+
+DESKTOP:
+
+- Sticky top navigation
+- Collapsible sidebar
+- Active page indicators
+- Smooth navigation transitions
+
+MOBILE:
+
+- Responsive navigation drawer
+- Touch-friendly controls
+- Proper menu closing behavior
+- No horizontal overflow
+
+BACK BUTTON:
+
+Include a functional back button
+where appropriate.
+
+It must navigate correctly.
+
+Never create broken navigation.
+
+============================================================
+5. PREMIUM ANIMATIONS
+============================================================
+
+Implement smooth, professional interactions.
+
+Include:
+
+- Smooth scrolling
+- Subtle zoom effects
+- Card hover animations
+- Sidebar transitions
+- Dropdown animations
+- Scroll reveal effects
+- Loading skeletons
+- Button interaction feedback
+- Chart transitions
+- Smooth page transitions
+
+Optional:
+
+- Subtle parallax effects
+- Restrained decorative background motion
+
+IMPORTANT:
+
+Animations must not reduce usability.
+
+Respect reduced-motion preferences.
+
+Avoid heavy animation dependencies.
+
+============================================================
+6. LIGHT AND DARK MODE
+============================================================
+
+Implement:
+
+- Light theme
+- Dark theme
+- System theme detection
+- Persistent user preference
+- Functional theme toggle
+
+Every application page must support both themes.
+
+Charts must adapt to theme changes.
+
+Prevent hydration mismatches.
+
+Maintain accessible contrast.
+
+============================================================
+7. SUPABASE AUTHENTICATION
+============================================================
+
+Implement:
+
+registerUser()
+loginUser()
+logoutUser()
+resetPassword()
+updatePassword()
+getCurrentUser()
+updateUserProfile()
+
+FEATURES:
+
+- Registration
+- Login
+- Logout
+- Email verification
+- Forgot password
+- Password reset
+- User profile management
+- Protected application routes
+- Secure session handling
+
+SECURITY:
+
+- Validate sessions server-side.
+- Reject invalid credentials.
+- Protect private API endpoints.
+- Enable Row Level Security.
+- Prevent cross-user data access.
+- Never expose authentication secrets.
+- Never log passwords or tokens.
+
+AUTH UI:
+
+Create:
+
+- Login page
+- Registration page
+- Email verification page
+- Forgot password page
+- Reset password page
+- User profile page
+
+Include validation and useful error messages.
+
+============================================================
+8. DATABASE ARCHITECTURE
+============================================================
+
+Use Supabase PostgreSQL.
+
+REQUIRED TABLES:
+
+profiles
+websites
+website_verifications
+monitoring_checks
+ssl_checks
+security_header_checks
+monitoring_jobs
+alert_rules
+alerts
+notifications
+notification_preferences
+monitoring_settings
+report_exports
+learning_modules
+learning_progress
+cyber_challenges
+challenge_attempts
+audit_logs
+
+DATABASE REQUIREMENTS:
+
+- UUID primary keys
+- Foreign keys
+- Unique constraints
+- Appropriate indexes
+- Created timestamps
+- Updated timestamps
+- Row Level Security
+- User ownership checks
+
+Every user-owned record must be associated
+with the authenticated user.
+
+Prevent users from accessing other users' data.
+
+Use additive migrations.
+
+Never reset production records.
+
+Test migration compatibility.
+
+============================================================
+9. WEBSITE MANAGEMENT
+============================================================
+
+Implement:
+
+addWebsite()
+getWebsites()
+getWebsiteById()
+updateWebsite()
+deleteWebsite()
+enableMonitoring()
+disableMonitoring()
+
+FEATURES:
+
+- Add website
+- Edit website
+- View website details
+- Remove website from active monitoring
+- Enable monitoring
+- Disable monitoring
+- Search websites
+- Filter websites
+
+Validate URLs.
+
+Normalize supported URLs.
+
+Prevent duplicate registrations per user.
+
+Store creation and update timestamps.
+
+Protect every operation through authorization.
+
+WEBSITE UI:
+
+Display:
+
+- Website name
+- Website URL
+- Verification status
+- Monitoring status
+- Response time
+- Last checked timestamp
+- SSL status
+
+Provide confirmation dialogs for
+destructive operations.
+
+Prefer safe deactivation or soft deletion
+when monitoring history must be preserved.
+
+============================================================
+10. WEBSITE OWNERSHIP VERIFICATION
+============================================================
+
+Implement:
+
+generateVerificationToken()
+verifyWebsiteOwnership()
+getVerificationStatus()
+revokeVerification()
+
+SUPPORT:
+
+1. DNS TXT verification
+2. Website-hosted verification token
+
+REQUIREMENTS:
+
+- Generate unpredictable tokens.
+- Associate tokens with users and websites.
+- Apply token expiration.
+- Prevent token reuse.
+- Record verification timestamps.
+- Verify ownership through the backend.
+- Reject invalid verification attempts.
+
+Do not start recurring monitoring until
+ownership verification succeeds.
+
+Reverify ownership when the monitored
+website identity changes.
+
+Website-hosted verification must use
+the hardened outbound HTTP client.
+
+Provide clear verification instructions.
+
+============================================================
+11. REAL UPTIME MONITORING
+============================================================
+
+Implement:
+
+checkWebsiteUptime()
+measureResponseTime()
+detectWebsiteStatus()
+saveMonitoringResult()
+getUptimeHistory()
+calculateUptimePercentage()
+
+WORKFLOW:
+
+1. Authenticate the user or scheduler.
+2. Retrieve the website record.
+3. Verify monitoring authorization.
+4. Confirm ownership verification.
+5. Validate the destination.
+6. Perform a controlled HTTP request.
+7. Measure actual response duration.
+8. Capture HTTP response status.
+9. Handle network errors.
+10. Handle timeouts.
+11. Classify the result.
+12. Save the result to PostgreSQL.
+13. Update the latest website status.
+14. Evaluate alert rules.
+
+STATUS VALUES:
+
+ONLINE
+OFFLINE
+DEGRADED
+UNKNOWN
+
+STORE:
+
+- Website ID
+- Timestamp
+- HTTP status
+- Response duration
+- Result status
+- Error type
+- Error message
+
+IMPORTANT:
+
+Never generate random monitoring results.
+
+Never report success when a real check fails.
+
+Distinguish network failures from HTTP errors.
+
+Make status classification configurable.
+
+Show UNKNOWN when no reliable result exists.
+
+============================================================
+12. CRITICAL SSRF PROTECTION
+============================================================
+
+SentinelX makes server-side requests to
+user-supplied website URLs.
+
+Implement strict SSRF protection.
+
+REQUIREMENTS:
+
+- Permit only HTTP and HTTPS.
+- Reject localhost.
+- Reject loopback addresses.
+- Reject private IP addresses.
+- Reject link-local addresses.
+- Reject cloud metadata endpoints.
+- Reject internal hostnames.
+- Reject unsupported schemes.
+- Restrict destination ports.
+- Validate DNS results.
+- Protect against DNS rebinding.
+- Validate every redirect destination.
+- Limit redirects.
+- Limit response sizes.
+- Apply strict request timeouts.
+- Never send authentication credentials
+  to monitored websites.
+
+Use a hardened outbound HTTP client.
+
+Prevent unsafe automatic redirects.
+
+Validate the actual connected destination.
+
+Prefer network-level egress restrictions.
+
+If the runtime cannot provide sufficient
+network protection, disable unsafe monitoring
+operations and document the limitation.
+
+Never claim complete SSRF protection
+based only on string matching or DNS checks.
+
+============================================================
+13. SSL/TLS CERTIFICATE MONITORING
+============================================================
+
+Implement:
+
+checkSSLCertificate()
+getCertificateExpiry()
+calculateDaysRemaining()
+validateCertificateHostname()
+saveSSLResult()
+
+INSPECT:
+
+- Certificate validity
+- Certificate expiration
+- Certificate issuer
+- Certificate subject
+- Hostname matching
+- TLS validation errors
+- Days remaining
+
+ALERT THRESHOLDS:
+
+30 days
+14 days
+7 days
+Expired
+
+Use genuine TLS inspection.
+
+Never fabricate certificate information.
+
+If certificate inspection is unsupported
+by the deployment runtime, implement a
+compatible secure worker or report the
+capability as unavailable.
+
+Do not bypass certificate validation
+to make checks appear successful.
+
+SSL UI:
+
+Show:
+
+- Certificate status
+- Expiration date
+- Days remaining
+- Certificate issuer
+- Certificate subject
+- Hostname validation
+- Security warnings
+
+============================================================
+14. HTTP SECURITY HEADERS
+============================================================
+
+Implement:
+
+analyzeSecurityHeaders()
+getMissingHeaders()
+evaluateHeaderConfiguration()
+saveSecurityHeaderResult()
+
+CHECK:
+
+Content-Security-Policy
+Strict-Transport-Security
+X-Content-Type-Options
+Referrer-Policy
+Permissions-Policy
+X-Frame-Options
+
+For each header return:
+
+- Header name
+- Present or missing
+- Actual value
+- Configuration assessment
+- Severity
+- Recommended correction
+
+Do not assume that a present header is secure.
+
+Evaluate actual configuration values.
+
+Never claim that HTTP headers alone
+prove a website is fully secure.
+
+SECURITY CENTER UI:
+
+Display:
+
+- Security findings
+- Missing headers
+- Configuration warnings
+- Severity badges
+- Technical explanations
+- Recommended corrections
+
+============================================================
+15. PERFORMANCE MONITORING
+============================================================
+
+Implement:
+
+measureResponseTime()
+getPerformanceHistory()
+calculateAverageResponseTime()
+detectSlowResponses()
+getPerformanceTrends()
+
+TRACK:
+
+- Response duration
+- Average response duration
+- Slow requests
+- Failed requests
+- Historical performance
+- Monitoring timestamps
+
+HISTORY FILTERS:
+
+24 Hours
+7 Days
+30 Days
+
+Use actual stored measurements.
+
+Never invent missing data.
+
+Do not confuse HTTP response duration
+with complete browser page-load time.
+
+PERFORMANCE UI:
+
+Create:
+
+- Response-time chart
+- Historical performance graph
+- Average response-time card
+- Slow-response indicators
+- Failed-check history
+
+Charts must use real database records.
+
+============================================================
+16. AUTOMATED MONITORING
+============================================================
+
+Implement:
+
+runMonitoringJob()
+getEligibleWebsites()
+processMonitoringBatch()
+scheduleMonitoringChecks()
+recordJobExecution()
+
+REQUIREMENTS:
+
+- Select verified websites.
+- Skip disabled websites.
+- Process controlled batches.
+- Prevent overlapping jobs.
+- Use idempotent execution.
+- Apply execution time limits.
+- Record successful checks.
+- Record failed checks.
+- Save job logs.
+- Handle partial failures.
+- Retry transient errors conservatively.
+
+Use a scheduler compatible with
+the selected free deployment plan.
+
+Verify actual scheduling limits.
+
+Do not promise unsupported frequencies.
+
+Protect scheduler endpoints.
+
+Use database-backed job coordination
+where appropriate.
+
+============================================================
+17. SMART ALERT SYSTEM
+============================================================
+
+Implement:
+
+createAlert()
+evaluateAlertRules()
+getAlerts()
+acknowledgeAlert()
+resolveAlert()
+deduplicateAlerts()
+
+ALERT TYPES:
+
+WEBSITE_DOWN
+WEBSITE_RECOVERED
+SSL_EXPIRING
+SSL_EXPIRED
+SSL_INVALID
+SLOW_RESPONSE
+SECURITY_HEADER_WARNING
+
+SEVERITY:
+
+INFO
+WARNING
+CRITICAL
+
+REQUIREMENTS:
+
+- Generate alerts from real monitoring results.
+- Prevent duplicate active alerts.
+- Apply configurable cooldown periods.
+- Resolve downtime alerts after confirmed recovery.
+- Store alert history.
+- Support acknowledgment.
+- Track creation and resolution timestamps.
+
+ALERT CENTER UI:
+
+Create:
+
+- Active alerts
+- Resolved alerts
+- Acknowledged alerts
+- Severity filters
+- Alert details
+- Alert history
+- Website-specific alerts
+
+Every action must persist correctly.
+
+============================================================
+18. NOTIFICATION SYSTEM
+============================================================
+
+Implement:
+
+createNotification()
+getNotifications()
+markNotificationRead()
+markAllNotificationsRead()
+updateNotificationPreferences()
+
+FEATURES:
+
+- In-app notifications
+- Unread notification count
+- Notification history
+- Notification preferences
+- Alert-related notifications
+
+OPTIONAL EMAIL:
+
+sendAlertEmail()
+sendRecoveryEmail()
+
+Email must use a real configured provider.
+
+If email is unavailable, report delivery
+as unavailable.
+
+Never claim delivery without provider acceptance.
+
+NOTIFICATION UI:
+
+- Notification bell
+- Unread badge
+- Notification dropdown
+- Notification history
+- Mark as read
+- Mark all as read
+
+============================================================
+19. MONITORING HISTORY
+============================================================
+
+Implement:
+
+getMonitoringHistory()
+filterMonitoringHistory()
+getWebsiteHistory()
+deleteMonitoringHistory()
+exportMonitoringHistory()
+
+SUPPORT:
+
+- Website filtering
+- Status filtering
+- Date filtering
+- Pagination
+- CSV export
+
+History deletion must require explicit
+authorization and confirmation.
+
+Never automatically delete historical records
+without a documented retention policy.
+
+============================================================
+20. REPORT GENERATION
+============================================================
+
+Implement:
+
+generateWebsiteReport()
+generateSecurityReport()
+generateUptimeReport()
+exportReportCSV()
+exportReportPDF()
+
+REPORT DATA:
+
+- Website details
+- Monitoring period
+- Uptime percentage
+- Failed checks
+- Response-time statistics
+- SSL status
+- Security-header findings
+- Alert history
+
+Reports must use actual stored data.
+
+Show insufficient-data states honestly.
+
+Do not claim complete security certification.
+
+REPORTS UI:
+
+- Website selection
+- Reporting period
+- Generate report
+- Preview report
+- Download CSV
+- Download PDF
+- Report history
+
+============================================================
+21. CYBER LEARNING CENTER
+============================================================
+
+Create an educational learning section.
+
+MODULES:
+
+1. Cybersecurity Fundamentals
+2. Website Security
+3. SSL/TLS Basics
+4. HTTP Security Headers
+5. Authentication and Authorization
+6. Common Web Vulnerabilities
+7. Defensive Security Practices
+8. Secure Web Development
+
+FEATURES:
+
+- Learning modules
+- Topic explanations
+- Progress tracking
+- Completion status
+- Beginner-friendly examples
+
+Store learning progress in Supabase.
+
+Learning content must be accurate
+and appropriate for defensive education.
+
+============================================================
+22. CYBER CHALLENGE CENTER
+============================================================
+
+Create interactive cybersecurity challenges.
+
+CHALLENGE TYPES:
+
+- Security headers identification
+- Password-strength analysis
+- Authentication concept quizzes
+- SSL certificate interpretation
+- Safe vulnerability recognition
+- Secure coding questions
+- Website security best practices
+
+FEATURES:
+
+- Difficulty levels
+- Challenge instructions
+- Answer submission
+- Result evaluation
+- Score tracking
+- Completion history
+- Learning feedback
+
+Use safe simulated scenarios.
+
+Never execute attacks against real targets.
+
+Store challenge attempts in PostgreSQL.
+
+Do not award points without validating answers.
+
+============================================================
+23. PREMIUM DASHBOARD
+============================================================
+
+Create a professional monitoring dashboard.
+
+DISPLAY:
+
+- Total monitored websites
+- Online websites
+- Offline websites
+- Degraded websites
+- Active alerts
+- Average response time
+- SSL warnings
+- Recent monitoring activity
+
+INCLUDE:
+
+- Uptime history chart
+- Response-time chart
+- Recent alerts
+- Website status list
+- Security findings summary
+- Quick actions
+
+QUICK ACTIONS:
+
+- Add Website
+- Verify Ownership
+- Check Now
+- View Alerts
+- Generate Report
+
+Every card must use real database data.
+
+Never create fake statistics.
+
+Show empty states when records do not exist.
+
+============================================================
+24. RESPONSIVE EXPERIENCE
+============================================================
+
+Support:
+
+- Mobile phones
+- Tablets
+- Laptops
+- Desktop monitors
+
+REQUIREMENTS:
+
+- Responsive navigation
+- Responsive cards
+- Responsive charts
+- Readable tables
+- Touch-friendly controls
+- No horizontal page overflow
+- Proper spacing
+- Accessible forms
+
+Test common viewport sizes.
+
+============================================================
+25. API ENDPOINTS
+============================================================
+
+Implement secure REST-style API routes.
+
+WEBSITES:
+
+GET    /api/websites
+POST   /api/websites
+GET    /api/websites/[id]
+PATCH  /api/websites/[id]
+DELETE /api/websites/[id]
+
+VERIFICATION:
+
+POST /api/websites/[id]/verify
+GET  /api/websites/[id]/verification
+
+MONITORING:
+
+POST /api/websites/[id]/check
+GET  /api/websites/[id]/history
+GET  /api/websites/[id]/status
+
+SSL:
+
+GET /api/websites/[id]/ssl
+
+SECURITY:
+
+GET /api/websites/[id]/headers
+
+PERFORMANCE:
+
+GET /api/websites/[id]/performance
+
+ALERTS:
+
+GET   /api/alerts
+PATCH /api/alerts/[id]
+
+NOTIFICATIONS:
+
+GET   /api/notifications
+PATCH /api/notifications/[id]
+
+REPORTS:
+
+GET  /api/reports
+POST /api/reports/generate
+
+LEARNING:
+
+GET  /api/learning
+GET  /api/learning/[id]
+POST /api/learning/[id]/progress
+
+CHALLENGES:
+
+GET  /api/challenges
+GET  /api/challenges/[id]
+POST /api/challenges/[id]/submit
+
+SCHEDULER:
+
+GET /api/cron/monitor
+
+API REQUIREMENTS:
+
+- Authenticate protected requests.
+- Enforce resource ownership.
+- Validate inputs using Zod.
+- Apply rate limits.
+- Use correct HTTP status codes.
+- Return consistent JSON responses.
+- Handle errors securely.
+- Never expose private server configuration.
+
+Use safe pagination.
+
+Avoid leaking internal error details.
+
+============================================================
+26. APPLICATION SECURITY
+============================================================
+
+Implement:
+
+- Secure authentication
+- Authorization
+- Row Level Security
+- Input validation
+- Rate limiting
+- SSRF protection
+- Secure error handling
+- Audit logging
+- Least-privilege access
+- Environment variable protection
+
+Never expose Supabase service-role credentials
+to the browser.
+
+Never log passwords or authentication tokens.
+
+Never expose another user's monitoring results.
+
+Protect expensive monitoring operations
+against abuse.
+
+============================================================
+27. ERROR HANDLING
+============================================================
+
+Handle:
+
+- Invalid URLs
+- DNS failures
+- Connection failures
+- HTTP errors
+- Timeouts
+- SSL validation failures
+- Database errors
+- Unauthorized access
+- Missing configuration
+- Scheduler failures
+- Notification failures
+- Report generation failures
+
+Display useful messages.
+
+Do not expose sensitive internal information.
+
+Use structured server-side logging.
+
+============================================================
+28. AUTOMATED TESTING
+============================================================
+
+Use Vitest and Playwright.
+
+AUTHENTICATION TESTS:
+
+- Valid login
+- Invalid login
+- Unauthorized requests
+- Session handling
+
+WEBSITE TESTS:
+
+- Add website
+- Update website
+- Delete website
+- Duplicate prevention
+
+VERIFICATION TESTS:
+
+- Valid token
+- Invalid token
+- Expired token
+- Revoked verification
+
+MONITORING TESTS:
+
+- Online website
+- Offline website
+- Timeout
+- Redirect
+- DNS failure
+- Database persistence
+
+SECURITY TESTS:
+
+- SSRF attempts
+- Private IP rejection
+- DNS rebinding scenarios
+- Unsafe redirect rejection
+- Cross-user access prevention
+- Unauthorized monitoring requests
+
+ALERT TESTS:
+
+- Alert generation
+- Alert deduplication
+- Alert acknowledgment
+- Alert resolution
+
+DATABASE TESTS:
+
+- RLS policies
+- Data isolation
+- Migration compatibility
+
+FRONTEND TESTS:
+
+- Navigation
+- Theme switching
+- Mobile responsiveness
+- Website management
+- Monitoring actions
+- Notification updates
+- Report downloads
+- Form validation
+
+Use mocks only in isolated automated tests.
+
+Production monitoring must use real services.
+
+============================================================
+29. IMPLEMENTATION ROADMAP
+============================================================
+
+PHASE 0:
+Repository inspection, architecture review,
+data preservation, and Git checkpoint.
+
+PHASE 1:
+Database schema and authentication.
+
+PHASE 2:
+Website management and ownership verification.
+
+PHASE 3:
+Secure real uptime monitoring.
+
+PHASE 4:
+Monitoring history and performance metrics.
+
+PHASE 5:
+SSL/TLS certificate inspection.
+
+PHASE 6:
+Security headers analysis.
+
+PHASE 7:
+Automated monitoring and scheduling.
+
+PHASE 8:
+Alerts and notifications.
+
+PHASE 9:
+Reports and exports.
+
+PHASE 10:
+Cyber Learning and Cyber Challenges.
+
+PHASE 11:
+Premium UI/UX integration.
+
+PHASE 12:
+Security hardening, automated testing,
+deployment verification, and documentation.
+
+IMPORTANT:
+
+Build a minimal functional application shell
+during early phases.
+
+Do not postpone all frontend integration
+until the final phase.
+
+After each phase:
+
+1. Run relevant tests.
+2. Verify database integrity.
+3. Check existing functionality.
+4. Fix detected errors.
+5. Document completed features.
+6. Record unresolved limitations.
+
+Do not skip testing.
+
+============================================================
+30. FINAL ACCEPTANCE CRITERIA
+============================================================
+
+The project is complete only when:
+
+1. Authentication works.
+2. Website management works.
+3. Ownership verification works.
+4. Real uptime checks execute.
+5. Monitoring results persist.
+6. TLS certificate checks return genuine data.
+7. Security headers are actually inspected.
+8. Performance metrics are calculated.
+9. Automated monitoring executes.
+10. Alerts trigger correctly.
+11. Notifications persist.
+12. Reports use real records.
+13. Users cannot access other users' data.
+14. SSRF protections are tested.
+15. Existing database records remain intact.
+16. API errors are handled correctly.
+17. Deployment configuration is documented.
+18. Automated tests have been executed.
+19. Navigation works.
+20. Theme switching works.
+21. Mobile layouts work.
+22. Charts use real measurements.
+23. Learning progress persists.
+24. Cyber challenges validate submissions.
+25. Export functionality works.
+26. No fake functionality remains.
+27. No visible button is nonfunctional.
+28. Existing working features remain intact.
+
+Do not mark incomplete features as complete.
+
+If infrastructure limitations prevent a feature,
+document the limitation and provide a safe
+implementation alternative.
+
+============================================================
+31. FINAL EXECUTION INSTRUCTIONS
+============================================================
+
+Start by inspecting the existing repository.
+
+Explain:
+
+- Existing architecture
+- Current framework
+- Current database
+- Existing features
+- Missing functionality
+- Security concerns
+- Proposed implementation changes
+
+Create a Git checkpoint before editing
+when Git is available.
+
+Then implement the application incrementally.
+
+Do not stop after generating a plan.
+
+Write actual code.
+
+Create required database migrations.
+
+Implement real API endpoints.
+
+Connect frontend components to backend services.
+
+Run relevant tests.
+
+Fix discovered errors.
+
+Document deployment requirements.
+
+Never claim that a test passed unless
+it was actually executed successfully.
+
+Never claim a feature works unless its
+behavior has been verified.
+
+Never delete or overwrite existing data.
+
+============================================================
+FINAL PRIORITIES
+============================================================
+
+1. Data preservation
+2. Security
+3. Real backend functionality
+4. Reliable database operations
+5. Genuine cybersecurity monitoring
+6. Authentication and authorization
+7. Automation
+8. Premium UI/UX
+9. Mobile responsiveness
+10. Testing
+11. Maintainability
+
+FINAL GOAL:
+
+Build SentinelX into a professional,
+visually impressive, secure, responsive,
+and genuinely functional cybersecurity
+monitoring SaaS.
+
+It must combine:
+
+PREMIUM FRONTEND
++
+SECURE BACKEND
++
+SUPABASE AUTHENTICATION
++
+POSTGRESQL DATABASE
++
+REAL WEBSITE MONITORING
++
+SSL/TLS INSPECTION
++
+SECURITY HEADERS ANALYSIS
++
+PERFORMANCE MONITORING
++
+AUTOMATED ALERTS
++
+REPORT GENERATION
++
+CYBERSECURITY LEARNING
++
+INTERACTIVE CYBER CHALLENGES
++
+AUTOMATED TESTING
+
+SentinelX must be suitable for demonstrating
+a serious cybersecurity SaaS product to
+potential clients.
+
+Do not create a decorative prototype.
+
+Build a genuinely working application.

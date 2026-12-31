@@ -1,0 +1,6 @@
+{
+  "name": "SentinelX",
+  "description": "Enterprise cybersecurity monitoring SaaS for uptime checks, SSL/TLS inspection, HTTP security headers analysis, smart alerts, reports, and defensive security training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
